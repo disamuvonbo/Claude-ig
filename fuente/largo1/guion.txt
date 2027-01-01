@@ -1,0 +1,145 @@
+## movil
+N|.3|Tu casero te acaba de escribir. Y está feliz.
+L|.3|Gracias por pagar siempre puntual. En cinco años no has fallado ni una vez.
+L|.1|Eres mi mejor inquilino.
+N|.3|Qué bonito, ¿no? Solo hay un problema.
+## cara
+N|.5|Tú nunca has pagado el alquiler.
+N|.3|Ni este mes. Ni el pasado. Ni una sola vez en cinco años.
+## llamada
+N|.4|Tú pensabas que lo pagaba tu mamá. Así que la llamas.
+T|.3|¿Yo? Mijo, yo pensaba que lo pagabas tú.
+## sospecha
+N|1.2|Entonces, ¿quién ha estado pagando tu casa?
+-|1.3|
+## titulo
+-|2.8|
+## investiga
+N|.2|Al día siguiente decides investigar. Y empiezas a notar cosas raras.
+## pista1
+N|.3|Primera pista. Hay pelos de perro en una corbata.
+N|.3|Tú no tienes corbatas.
+## pista2
+N|.3|Segunda pista. La cafetera está caliente a las seis de la mañana.
+N|.3|Tú te despiertas a las once.
+## pista3
+N|.3|Tercera pista. En la basura hay un recibo de tintorería.
+N|.2|Un traje. Talla, perro mediano.
+## pared
+N|.5|Miras a Bruno. Bruno mira a la pared.
+M|.4|Bruno, ¿tú sabes algo de esto?
+N|.6|Bruno se rasca la oreja.
+N|.2|Es el gesto exacto que haría alguien que sabe algo de esto.
+## flojo
+N|.4|Y entonces te das cuenta. Bruno se pasa el día durmiendo.
+N|.2|Siempre dijiste que era un perro flojo.
+N|.3|Pero nadie tiene tanto sueño de día, si de noche no está haciendo nada.
+## cama
+N|.4|Así que esa noche apagas la luz, te tapas hasta la nariz, y finges dormir.
+N|.8|Tres de la mañana. Suena una alarma muy bajita.
+## espejo
+N|.5|Bruno se levanta. En dos patas.
+N|.3|Se lava los dientes. Se pone la corbata. Se mira al espejo y dice.
+P|.4|Un día más, campeón.
+## asoma
+N|.7|Habla. Tu perro habla.
+N|.3|Y tiene mejor autoestima que tú.
+## cobija
+N|.4|Antes de salir, se acerca a tu cama. Tú cierras los ojos.
+N|.3|Te acomoda la cobija. Te pone el celular a cargar. Y se va con su maletín.
+## arbusto
+N|.4|Lo sigues en pijama, escondido detrás de un arbusto.
+N|.3|Es de plástico. Lo llevas contigo.
+## bus
+N|.4|Bruno sube al autobús. El chofer se quita la gorra.
+C|.3|Buenas noches, don Bruno.
+N|.3|A ti, ese mismo chofer nunca te ha devuelto el saludo.
+## banco
+N|.4|Bruno entra al banco. Por la puerta principal. Con llave.
+## pasillo
+N|.4|Entras detrás de él. Cruzas un pasillo larguísimo.
+N|.2|Y en la última puerta hay un letrero dorado. Bruno. Gerente.
+N|.5|Intentas irte sin hacer ruido. Pisas un juguete que chilla.
+## oficina1
+P|.9|Llegas tarde. Siéntate.
+N|.4|Y te sientas. Ni siquiera lo piensas. Te sientas.
+P|.5|Cinco años. Cinco años esperando a que preguntaras quién paga la casa.
+M|.3|Yo pensé que era mi mamá.
+P|.4|Tu mamá piensa que trabajas.
+## ascenso
+N|.6|Le preguntas cómo llegó a gerente. Él te cuenta que empezó de guardia.
+N|.3|Una noche olió un billete falso. Luego olió una firma falsa.
+N|.2|Después olió a un director que mentía.
+P|.3|Y desde entonces, su oficina es mía.
+## contrato
+N|.4|Bruno abre un cajón y saca un contrato.
+P|.3|Si quieres que siga pagando, hay condiciones.
+P|.4|Primera. Dos paseos al día. Y cuando digo paseo, es paseo.
+P|.2|No es abrir la puerta y mirar el celular.
+P|.4|Segunda. Nada de comida barata. He leído los ingredientes. Yo sí leo.
+P|.4|Tercera. El sofá es mío.
+## negocia
+M|.4|¿Y si el sofá es de los dos?
+N|.5|Bruno se quita los lentes. Muy despacio.
+P|.5|Hagamos algo. Mañana tú vienes a trabajar por mí, y yo me quedo en casa.
+P|.2|Si aguantas un solo día, el sofá es tuyo.
+N|.4|Un día. Sentado en una oficina. ¿Qué tan difícil puede ser?
+## trabajo1
+N|.6|Nueve de la mañana. Ya quieres irte.
+## trabajo2
+N|.4|Nueve y cinco. Entra doña Pera.
+D|.3|Quiero un préstamo para abrir una tienda de paraguas. En el desierto.
+N|.4|Te da pena decirle que no. Le dices que sí.
+## trabajo3
+N|.4|Entra un señor con bigote falso.
+B|.3|Soy el dueño del banco.
+N|.3|Te parece raro, pero le das las llaves.
+## desastre
+N|.4|A las once has prestado tres millones y has perdido una caja fuerte.
+N|.2|Y le has dicho te quiero a un cliente, por teléfono.
+## brunocasa
+N|.5|Mientras tanto, Bruno está en casa. Se despertó a las once.
+N|.3|Abrió la nevera. La miró catorce minutos. No sacó nada.
+P|.4|Esto es agotador. ¿Cómo lo hace todos los días?
+## llora
+N|.4|A las doce en punto llamas a Bruno. Llorando.
+M|.2|¡Ven, por favor!
+## arregla
+N|.4|Él llega en cuatro minutos. Huele el aire una sola vez.
+N|.3|Encuentra la caja fuerte. Le quita el bigote al señor.
+N|.2|Y a doña Pera le consigue un local, en la ciudad donde más llueve.
+N|.4|Doce y diez. Todo arreglado.
+P|.4|El sofá, es mío.
+## tarde
+N|1.0|Ya no queda nadie en el banco. Y por fin se lo preguntas.
+M|.5|Bruno, ¿por qué? Podías irte. Podías tener tu propia casa.
+M|.2|¿Por qué pagaste la mía?
+N|.8|Bruno saca una foto del cajón. Es vieja, y está mordida en una esquina.
+## foto
+P|.7|El día que me encontraste, te habían despedido.
+P|.3|Tenías un solo sándwich para todo el día. Y me diste la mitad.
+N|.6|Tú no te acordabas.
+P|.4|Y me dijiste. Tranquilo, yo te voy a cuidar.
+## escritura
+P|.7|Era mentira. No sabías cuidar ni una planta.
+P|.5|Pero nadie me lo había dicho nunca.
+N|.7|Entonces te pasa un último papel. No es un recibo.
+N|.3|Es una escritura, con una huella de perro al final.
+P|.5|Este mes ya no hay alquiler. Terminé de comprarla.
+P|.4|La casa es nuestra.
+-|1.2|
+P|.1|No llores en la alfombra. Es nueva.
+## pata
+P|.7|Trato hecho. Dame la pata.
+N|.4|Y tú, se la das.
+P|.5|Buen chico.
+## camino
+N|.6|Llegan a casa juntos. Por primera vez en cinco años, abres la puerta sabiendo quién la paga.
+## gato
+N|.5|Pero adentro hay alguien sentado a oscuras, en el sofá.
+G|.8|Qué historia tan bonita.
+G|.5|Ahora, hablemos de la luz.
+## final
+N|.7|¿Y tú? Si tu mascota te cobrara algo, ¿qué sería?
+N|.2|Escríbelo abajo. El gato está tomando nota.
+-|6|
