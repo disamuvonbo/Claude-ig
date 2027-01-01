@@ -1,0 +1,23 @@
+const W=1080,H=1920;
+const bg=(a,b,g,fl=1390)=>`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#g)"/><rect y="${fl}" width="1080" height="${1920-fl}" fill="${g}"/><path d="M0 ${fl}H1080" stroke="${INK}" stroke-width="9"/>`;
+const sh=(x,y,r)=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="22" fill="${INK}" opacity=".22"/>`;
+const pop=(t,t0,x,y,inner,r=0)=>t<t0?'':G(x,y,back((t-t0)/.32),inner,r);
+const cap=(t,t0,lines,y=330,s=82)=>pop(t,t0,540,y,text(lines,0,0,s));
+const bub=(t,t0,x,y,w,lines,tx,s=54)=>{const h=lines.length*s*1.1+64;return pop(t,t0,x,y,P(`M${tx-34} ${h/2-10}L${tx} ${h/2+70}L${tx+42} ${h/2-10}`,'#fff',9)+R(-w/2,-h/2,w,h,46,'#fff',9)+`<rect x="${tx-30}" y="${h/2-18}" width="68" height="16" fill="#fff"/>`+text(lines,0,-h/2+32+s*.88,s,{c:INK,k:'#d6263f',plain:1}))};
+const talk=(t,a,b)=>t>a&&t<b?Math.abs(Math.sin(t*17)):0;
+const bill=(x,y,r,s=1)=>G(x,y,s,R(-62,-34,124,68,8,'#6fd36b',6)+E(0,0,20,20,'#c9f5c1',5),r);
+const win=(x,y,night)=>R(x,y,250,290,18,night?'#5b69c9':'#9fe1ff',10)+(night?E(x+170,y+80,34,34,'#fff3b8',5):`<circle cx="${x+175}" cy="${y+80}" r="36" fill="#FFD92E"/>`)+P(`M${x+125} ${y}v290M${x} ${y+145}h250`,'none',9);
+const bob=(t,f=2.2,a=8)=>Math.sin(t*f*Math.PI)*a;
+
+const rec=(s,m)=>Object.entries(m).reduce((a,[k,v])=>a.split(k).join(v),s);
+const limon=o=>rec(hero(o),{'#FF8F3C':'#FFE14D','#1fb5a6':'#4a5a8c','#fff3d6':'#4a5a8c','#ffc186':'#fffbd0'})+P('M-12 -256h24l14 78l-26 24l-26 -24z','#e0344b',6);
+const kiwi=(o,lux)=>rec(hero(o),{'#FF8F3C':'#A98550','#1fb5a6':lux?'#2b2f55':'#3f7d4f','#fff3d6':lux?'#2b2f55':'#3f7d4f','#ffc186':'#d4b27d'})+(lux?P('M-100 -450l-16 -96l58 40l58 -62l58 62l58 -40l-16 96z','#FFD92E',8):P('M-122 -420q0 -122 122 -122q122 0 122 122z','#3d6fd1',8)+P('M-60 -424q100 -26 220 6q-90 36 -220 14z','#2f57a8',8));
+const abuela=o=>rec(hero(o),{'#FF8F3C':'#ffb27d','#1fb5a6':'#eef2ff','#fff3d6':'#ff8a5c','#34406b':'#dfe5f7'})+`<g fill="none" stroke="${INK}" stroke-width="8"><circle cx="-44" cy="-384" r="44"/><circle cx="44" cy="-384" r="44"/></g><circle cx="0" cy="-392" r="172" fill="#bfe9ff" fill-opacity=".3" stroke="${INK}" stroke-width="9"/><path d="M-110 -470q30 -50 80 -60" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/>`;
+const mop=(x,y,r=0)=>G(x,y,1,L(0,-20,0,-430,'#c98b4f',12)+P('M-60 0q0 -50 60 -50q60 0 60 50l-20 -8l-20 12l-20 -12l-20 12l-20 -12z','#eef2ff',7),r);
+const pulpo=(t,o={})=>{let s='';for(let i=0;i<6;i++){const x=-150+i*60,w=Math.sin(t*5+i)*46;s+=L(x*.6,-120,x*1.5+w,-6,'#a05be8',34,x*1.5-w,-90)}return `<g style="--lid:#a05be8">`+s+L(-110,-230,-235,-330+Math.sin(t*9)*40,'#a05be8',34,-220,-210)+E(0,-270,160,180,'#a05be8',8)+eyes(o.eyes||'open',-270,56)+mouth(o.mouth||'smile',-200)+'</g>'};
+const lata=(x,y)=>G(x,y,1,R(-62,-64,124,64,12,'#cfd6e6',7)+R(-62,-48,124,34,0,'#3d8bd9',5)+text(['ATÚN'],0,-22,26,{c:'#fff',plain:1}));
+const nevera=ab=>R(-170,-760,340,760,26,'#dfe9f2',10)+(ab?R(-140,-730,280,700,14,'#fff9cf',6)+[-540,-350,-170].map(y=>`<path d="M-140 ${y}h280" stroke="${INK}" stroke-width="7"/>`).join('')+R(-100,-420,60,70,10,'#ff7a59',6)+E(50,-205,34,34,'#79dc63',6)+R(20,-620,50,80,10,'#8fdcff',6):P('M110 -420v120','none',12));
+const spark=(t,x,y,n=8,r=200,c='#FFD92E')=>t<0||t>.7?'':[...Array(n)].map((_,i)=>{const a=i*6.283/n,d=r*(.45+.55*ease(t/.6));return `<g opacity="${1-t/.7}">`+G(x+Math.cos(a)*d,y+Math.sin(a)*d,1.1,P('M0 -30l9 21l21 9l-21 9l-9 21l-9 -21l-21 -9l21 -9z',c,5),t*200)+'</g>'}).join('');
+const lluvia=t=>[...Array(26)].map((_,i)=>{const p=(t*1.6+i*.217)%1;return `<path d="M${(i*97)%1080} ${p*1400-60}l-14 56" stroke="#9fd0ff" stroke-width="8" stroke-linecap="round"/>`}).join('');
+const casilleros=[0,1,2,3,4,5].map(i=>R(i*184-14,620,176,772,8,i%2?'#4fa3d9':'#5fb2e6',8)+`<path d="M${i*184+40} 720h70M${i*184+40} 750h70" stroke="${INK}" stroke-width="7"/>`).join('');
+const ciudad=c=>[[0,300],[150,470],[310,360],[470,560],[640,400],[800,520],[950,330]].map(([x,h])=>R(x-10,1390-h,160,h+10,6,c,7)+[0,1,2,3].map(k=>k*80+100<h?`<path d="M${x+30} ${1390-h+60+k*80}h26M${x+80} ${1390-h+60+k*80}h26" stroke="#ffe98a" stroke-width="26"/>`:'').join('')).join('');
