@@ -50,3 +50,108 @@ s4_6c|K|La lluvia también.
 s4_7a|N|El director, al día siguiente.
 s4_7b|K|Te falta una esquina.
 s4_7c|N|¿Qué abrirías tú con esa llave?
+# LARGO 1
+l_001|N|Tu casero te acaba de escribir. Y está feliz.
+l_002|L|Gracias por pagar siempre puntual. En cinco años no has fallado ni una vez.
+l_003|L|Eres mi mejor inquilino.
+l_004|N|Qué bonito, ¿no? Solo hay un problema.
+l_005|N|Tú nunca has pagado el alquiler.
+l_006|N|Ni este mes. Ni el pasado. Ni una sola vez en cinco años.
+l_007|N|Tú pensabas que lo pagaba tu mamá. Así que la llamas.
+l_008|T|¿Yo? Mijo, yo pensaba que lo pagabas tú.
+l_009|N|Entonces, ¿quién ha estado pagando tu casa?
+l_010|N|Al día siguiente decides investigar. Y empiezas a notar cosas raras.
+l_011|N|Primera pista. Hay pelos de perro en una corbata.
+l_012|N|Tú no tienes corbatas.
+l_013|N|Segunda pista. La cafetera está caliente a las seis de la mañana.
+l_014|N|Tú te despiertas a las once.
+l_015|N|Tercera pista. En la basura hay un recibo de tintorería.
+l_016|N|Un traje. Talla, perro mediano.
+l_017|N|Miras a Bruno. Bruno mira a la pared.
+l_018|M|Bruno, ¿tú sabes algo de esto?
+l_019|N|Bruno se rasca la oreja.
+l_020|N|Es el gesto exacto que haría alguien que sabe algo de esto.
+l_021|N|Y entonces te das cuenta. Bruno se pasa el día durmiendo.
+l_022|N|Siempre dijiste que era un perro flojo.
+l_023|N|Pero nadie tiene tanto sueño de día, si de noche no está haciendo nada.
+l_024|N|Así que esa noche apagas la luz, te tapas hasta la nariz, y finges dormir.
+l_025|N|Tres de la mañana. Suena una alarma muy bajita.
+l_026|N|Bruno se levanta. En dos patas.
+l_027|N|Se lava los dientes. Se pone la corbata. Se mira al espejo y dice.
+l_028|P|Un día más, campeón.
+l_029|N|Habla. Tu perro habla.
+l_030|N|Y tiene mejor autoestima que tú.
+l_031|N|Antes de salir, se acerca a tu cama. Tú cierras los ojos.
+l_032|N|Te acomoda la cobija. Te pone el celular a cargar. Y se va con su maletín.
+l_033|N|Lo sigues en pijama, escondido detrás de un arbusto.
+l_034|N|Es de plástico. Lo llevas contigo.
+l_035|N|Bruno sube al autobús. El chofer se quita la gorra.
+l_036|C|Buenas noches, don Bruno.
+l_037|N|A ti, ese mismo chofer nunca te ha devuelto el saludo.
+l_038|N|Bruno entra al banco. Por la puerta principal. Con llave.
+l_039|N|Entras detrás de él. Cruzas un pasillo larguísimo.
+l_040|N|Y en la última puerta hay un letrero dorado. Bruno. Gerente.
+l_041|N|Intentas irte sin hacer ruido. Pisas un juguete que chilla.
+l_042|P|Llegas tarde. Siéntate.
+l_043|N|Y te sientas. Ni siquiera lo piensas. Te sientas.
+l_044|P|Cinco años. Cinco años esperando a que preguntaras quién paga la casa.
+l_045|M|Yo pensé que era mi mamá.
+l_046|P|Tu mamá piensa que trabajas.
+l_047|N|Le preguntas cómo llegó a gerente. Él te cuenta que empezó de guardia.
+l_048|N|Una noche olió un billete falso. Luego olió una firma falsa.
+l_049|N|Después olió a un director que mentía.
+l_050|P|Y desde entonces, su oficina es mía.
+l_051|N|Bruno abre un cajón y saca un contrato.
+l_052|P|Si quieres que siga pagando, hay condiciones.
+l_053|P|Primera. Dos paseos al día. Y cuando digo paseo, es paseo.
+l_054|P|No es abrir la puerta y mirar el celular.
+l_055|P|Segunda. Nada de comida barata. He leído los ingredientes. Yo sí leo.
+l_056|P|Tercera. El sofá es mío.
+l_057|M|¿Y si el sofá es de los dos?
+l_058|N|Bruno se quita los lentes. Muy despacio.
+l_059|P|Hagamos algo. Mañana tú vienes a trabajar por mí, y yo me quedo en casa.
+l_060|P|Si aguantas un solo día, el sofá es tuyo.
+l_061|N|Un día. Sentado en una oficina. ¿Qué tan difícil puede ser?
+l_062|N|Nueve de la mañana. Ya quieres irte.
+l_063|N|Nueve y cinco. Entra doña Pera.
+l_064|D|Quiero un préstamo para abrir una tienda de paraguas. En el desierto.
+l_065|N|Te da pena decirle que no. Le dices que sí.
+l_066|N|Entra un señor con bigote falso.
+l_067|B|Soy el dueño del banco.
+l_068|N|Te parece raro, pero le das las llaves.
+l_069|N|A las once has prestado tres millones y has perdido una caja fuerte.
+l_070|N|Y le has dicho te quiero a un cliente, por teléfono.
+l_071|N|Mientras tanto, Bruno está en casa. Se despertó a las once.
+l_072|N|Abrió la nevera. La miró catorce minutos. No sacó nada.
+l_073|P|Esto es agotador. ¿Cómo lo hace todos los días?
+l_074|N|A las doce en punto llamas a Bruno. Llorando.
+l_075|M|¡Ven, por favor!
+l_076|N|Él llega en cuatro minutos. Huele el aire una sola vez.
+l_077|N|Encuentra la caja fuerte. Le quita el bigote al señor.
+l_078|N|Y a doña Pera le consigue un local, en la ciudad donde más llueve.
+l_079|N|Doce y diez. Todo arreglado.
+l_080|P|El sofá, es mío.
+l_081|N|Ya no queda nadie en el banco. Y por fin se lo preguntas.
+l_082|M|Bruno, ¿por qué? Podías irte. Podías tener tu propia casa.
+l_083|M|¿Por qué pagaste la mía?
+l_084|N|Bruno saca una foto del cajón. Es vieja, y está mordida en una esquina.
+l_085|P|El día que me encontraste, te habían despedido.
+l_086|P|Tenías un solo sándwich para todo el día. Y me diste la mitad.
+l_087|N|Tú no te acordabas.
+l_088|P|Y me dijiste. Tranquilo, yo te voy a cuidar.
+l_089|P|Era mentira. No sabías cuidar ni una planta.
+l_090|P|Pero nadie me lo había dicho nunca.
+l_091|N|Entonces te pasa un último papel. No es un recibo.
+l_092|N|Es una escritura, con una huella de perro al final.
+l_093|P|Este mes ya no hay alquiler. Terminé de comprarla.
+l_094|P|La casa es nuestra.
+l_095|P|No llores en la alfombra. Es nueva.
+l_096|P|Trato hecho. Dame la pata.
+l_097|N|Y tú, se la das.
+l_098|P|Buen chico.
+l_099|N|Llegan a casa juntos. Por primera vez en cinco años, abres la puerta sabiendo quién la paga.
+l_100|N|Pero adentro hay alguien sentado a oscuras, en el sofá.
+l_101|G|Qué historia tan bonita.
+l_102|G|Ahora, hablemos de la luz.
+l_103|N|¿Y tú? Si tu mascota te cobrara algo, ¿qué sería?
+l_104|N|Escríbelo abajo. El gato está tomando nota.
