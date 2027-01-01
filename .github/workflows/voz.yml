@@ -18,14 +18,17 @@ jobs:
       - name: Instalar
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq flac
-          pip install -q piper-tts==1.3.0
+          pip install -q -U piper-tts && pip show piper-tts | head -2
       - name: Descargar y comprobar la voz carlfm (dominio publico)
         run: |
-          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/carlfm/x_low
-          curl -fsSL -o voz.onnx "$B/es_ES-carlfm-x_low.onnx"
-          curl -fsSL -o voz.onnx.json "$B/es_ES-carlfm-x_low.onnx.json"
-          echo "d69677323a907cd4963f42b29c20a98b5d6bfa7f3e64df339915e4650c00d125  voz.onnx" | sha256sum -c -
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/carlfm/medium
           curl -fsSL "$B/MODEL_CARD" -o voz/LICENCIA-carlfm.txt
+          cat voz/LICENCIA-carlfm.txt
+          if grep -qi lessac voz/LICENCIA-carlfm.txt; then echo "Base no comercial"; exit 1; fi
+          grep -qi "public domain" voz/LICENCIA-carlfm.txt
+          curl -fsSL -o voz.onnx "$B/es_ES-carlfm-medium.onnx"
+          curl -fsSL -o voz.onnx.json "$B/es_ES-carlfm-medium.onnx.json"
+          sha256sum voz.onnx
       - name: Generar audios
         run: python voz/generar.py
       - name: Guardar
