@@ -1,0 +1,20 @@
+01|N|En este pueblo, todos usan el ascensor.
+02|N|Todos, menos yo.
+03|N|Hay ascensor para subir un escalón.
+04|N|Hay ascensor para subir a la cama.
+05|N|Hasta el perro tiene ascensor.
+06|N|Yo subo por las escaleras.
+07|H|Jas. Jas. Jas.
+08|N|Vivo en el piso cien.
+09|N|Todos se ríen de mí.
+10|A|Niño, las escaleras son del siglo pasado.
+11|N|Yo sigo subiendo.
+12|N|Pero un día, se fue la luz.
+13|N|Y el alcalde se quedó atrapado en el piso noventa y nueve.
+14|N|Nadie sabía usar una escalera.
+15|N|Un señor le buscaba el botón.
+16|N|Entonces, todos me miraron a mí.
+17|N|Bajé al alcalde en la espalda. Noventa y nueve pisos.
+18|N|Ahora, en este pueblo, todos usan las escaleras.
+19|N|Todos, menos yo.
+20|N|Estoy cansado.

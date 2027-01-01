@@ -1,0 +1,38 @@
+name: Generar voces pueblo
+on:
+  workflow_dispatch:
+  push:
+    branches: [pueblo]
+    paths: ["pueblo/textos.txt", "pueblo/generar.py"]
+permissions:
+  contents: write
+concurrency: pueblo
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq flac
+          pip install -q -U piper-tts && pip show piper-tts | head -2
+      - name: Descargar y comprobar la voz carlfm (dominio publico)
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/carlfm/medium
+          curl -fsSL "$B/MODEL_CARD" -o pueblo/LICENCIA-carlfm.txt
+          cat pueblo/LICENCIA-carlfm.txt
+          if grep -qi lessac pueblo/LICENCIA-carlfm.txt; then echo "Base no comercial"; exit 1; fi
+          grep -qi "public domain" pueblo/LICENCIA-carlfm.txt
+          curl -fsSL -o voz.onnx "$B/es_ES-carlfm-medium.onnx"
+          curl -fsSL -o voz.onnx.json "$B/es_ES-carlfm-medium.onnx.json"
+          sha256sum voz.onnx
+      - name: Generar audios
+        run: python pueblo/generar.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pueblo && (git diff --cached --quiet || (git commit -qm "Audios de voz generados" && git push -q))
