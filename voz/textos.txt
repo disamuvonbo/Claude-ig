@@ -1,0 +1,52 @@
+# id|personaje|texto   N narrador, M Mandarino, P perro Bruno, G gato, K Don Kiwi, L Don Limon, A abuela, X amigo
+s1_1|N|¿Y si tu perro llevara cinco años pagando tu alquiler?
+s1_2a|N|Tu casero te da las gracias por pagar puntual.
+s1_2b|N|Pero tú nunca has pagado.
+s1_3|N|Esa noche finges dormir. Y tu perro sale con maletín.
+s1_4|N|Lo sigues. Hasta el banco.
+s1_5a|N|No es cliente. ¡Es el gerente!
+s1_5b|P|Llegas tarde. Siéntate.
+s1_6|N|Tiene condiciones. Dos paseos al día, comida buena, y el sofá es suyo.
+s1_7a|P|Trato hecho. Dame la pata.
+s1_7b|N|Y tú, se la das.
+s1_7c|P|Buen chico.
+s1_8a|N|Llegas a casa más tranquilo.
+s1_8b|G|Bien. Ahora hablemos de la luz.
+s2_1|N|¿Y si tu gato te cobrara la luz?
+s2_2a|N|Lleva tres años anotándolo todo.
+s2_2b|G|Tres de la mañana. Nevera abierta. Sin sacar nada.
+s2_3|N|Tú, mirando. Catorce minutos. En silencio.
+s2_4a|M|¡Tú duermes sobre el router!
+s2_4b|G|Lo mantengo caliente. De nada.
+s2_5a|G|Puedes pagar con dinero.
+s2_5b|G|O con cuarenta latas.
+s2_6|N|Y pagas. Todo en atún.
+s2_7a|P|¿Le pagaste? La luz ya la pagué yo.
+s2_7b|N|Te estafó tu gato.
+s3_1|N|¿Y si cada mentira tuya se hiciera realidad?
+s3_2a|M|Jefe, ya estoy llegando.
+s3_2b|N|¡Puf! Con cama y todo.
+s3_3a|M|Es que me atacó un pulpo.
+s3_3b|N|No debiste decir eso.
+s3_4a|M|Mi abuela es astronauta.
+s3_4b|A|¿Ya comiste, mijo?
+s3_5a|N|Entonces aprendes.
+s3_5b|M|¡Soy millonario!
+s3_6a|X|¿Estás bien?
+s3_6b|M|Sí. Estoy bien.
+s3_6c|N|Y por primera vez, fue verdad.
+s3_7|N|El pulpo se quedó a vivir.
+s4_1|N|¿Y si el conserje fuera el dueño de la ciudad?
+s4_2a|N|Todos se ríen de Don Kiwi.
+s4_2b|N|Tú le ayudas a trapear.
+s4_3a|N|Él te regala una llave.
+s4_3b|K|Para cuando llueva.
+s4_4a|L|¡Estás expulsado!
+s4_4b|N|Y entonces, empieza a llover.
+s4_5|N|Abres el cuarto de las escobas. Pero no hay escobas.
+s4_6a|K|Esta escuela es mía.
+s4_6b|K|Y la calle. Y el banco.
+s4_6c|K|La lluvia también.
+s4_7a|N|El director, al día siguiente.
+s4_7b|K|Te falta una esquina.
+s4_7c|N|¿Qué abrirías tú con esa llave?
